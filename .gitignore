@@ -3,4 +3,4 @@ __pycache__/
 package
 lambda_deploy.zip
 
-postgresql://neondb_owner:npg_14vmObyWZfeX@ep-purple-bread-big2koqu.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+postgresql:
